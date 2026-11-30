@@ -1,1 +1,1 @@
-
+<img src=dead.webp>
